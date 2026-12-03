@@ -34,10 +34,8 @@ Cada pedido nuevo usa medios compartidos en `docs/comun/` y sus propios medios e
 
 Repositorio independiente: https://github.com/rotfflores/streaming-us-3
 
-Demo: https://rotfflores.github.io/streaming-us-3/demo-regalo/
+Demo: https://streaming-us-3.rotfstudio.com/demo-regalo/
 
-GitHub Pages publica `main /docs`, con HTTPS. Los metadatos de la demo y el generador de pedidos utilizan esta dirección pública.
+GitHub Pages publica `main /docs`, con dominio propio declarado en `docs/CNAME`. Los metadatos y el generador de pedidos utilizan el dominio de v3.
 
-El dominio `streaming-us-3.rotfstudio.com` y su proxy de Cloudflare están pendientes de acceso al panel. No se incluye CNAME hasta configurar el dominio.
-
-Para reproducir la configuración de red de streaming 2 se requiere configurar el subdominio nuevo en GitHub Pages y crear su propio CNAME de Cloudflare hacia `rotfflores.github.io`, con el proxy activado. Después, regenerar metadatos con `node herramientas/pedido.cjs demo-regalo --actualizar https://streaming-us-3.rotfstudio.com/` y ajustar la URL por defecto del generador. No cambiar registros ni repositorios de las instalaciones existentes.
+Cloudflare: CNAME `streaming-us-3` hacia `rotfflores.github.io`, TTL automático, proxy activado, igual que streaming 2. Se agregó únicamente el registro nuevo; los registros de streaming original, streaming 2 y clientes existentes no se modificaron.

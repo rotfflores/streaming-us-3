@@ -9,4 +9,4 @@
 - Navegador: recorrido intro → contraseña → perfil → inicio correcto; reproductor de ambas películas abre y avanza; vista de inicio y reproductor revisadas a 390 × 844. Sin avisos ni errores en la consola de las páginas revisadas.
 - Aislamiento: los archivos creados están únicamente dentro de `streaming-us-3/`. No se editaron el original, streaming 2 ni los pedidos de clientes.
 
-La revisión móvil usa un tamaño de ventana del navegador; no sustituye una prueba en iPhone Safari y Android físicos. GitHub Pages está habilitado en el repositorio público independiente; DNS y proxy Cloudflare del dominio propio están pendientes de inicio de sesión. No se modificó infraestructura de clientes existentes.
+La revisión móvil usa un tamaño de ventana del navegador; no sustituye una prueba en iPhone Safari y Android físicos. GitHub Pages está habilitado en el repositorio público independiente. Se agregó el CNAME streaming-us-3 a rotfflores.github.io en Cloudflare con proxy activado y TTL automático, conservando los registros existentes. No se modificó infraestructura de clientes existentes.
