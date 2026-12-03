@@ -127,7 +127,12 @@
 
   // Devuelve false si redirige. Orden: estreno → intro → contraseña → perfil
   function gate(page) {
-    if (page === "splash") return true;
+    if (page === "splash") {
+      // Al abrir la presentación de nuevo, pedir la contraseña sin borrar los recuerdos ni el avance.
+      ls.del("lulu_munoz_auth");
+      ss.del("lulu_munoz_intro"); ss.del("lulu_munoz_who");
+      return true;
+    }
     const goTo = (u) => { location.replace(u); return false; };
     const here = (location.pathname.split("/").pop() || "index.html") + location.search;
     if (!estrenoOk()) return goTo("splash.html");
@@ -819,6 +824,7 @@
     document.title = `${epFull(ep)} | Temporadas de Nosotros`;
 
     const D = ep.duracion || 75, INTRO = 6;
+    const MUSIC_START = ep.musicaDesdeInicio ? 0 : INTRO;
     let t = !isDone(ep.id) && S.watch[ep.id] ? S.watch[ep.id] * D : 0;
     if (t > D - 3) t = 0;
     const scenes = ep.escenas?.length ? ep.escenas : [{ texto: ep.descripcion }];
@@ -884,8 +890,8 @@
     function play() {
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      if (MUSIC_START > 0 && t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
+      if (t >= MUSIC_START) music?.play().catch(() => {});
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
     }
@@ -935,7 +941,7 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
+      if (playing && t >= MUSIC_START && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
       if (playing) saveWatch();
     }
 

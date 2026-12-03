@@ -49,6 +49,7 @@
  ['rosas','Hay palabras que quisiera entregarte','con la misma ternura que unas flores.'],
  [17,'Eres una parte muy importante de mi vida.','Y agradezco todo lo que compartimos.'],
  [22,'En los días sencillos también hay amor.','En las ganas de estar y de acompañarnos.'],
+ [23],
  [sol,'Le agradezco a Dios que estés conmigo.','Por tu presencia y por esta historia.'],
  [16,'Y entre nuestros recuerdos más recientes,','también están estas flores de cumpleaños.'],
  [18,'Una serenata con tu nombre.','Un momento preparado para celebrarte.'],
@@ -57,7 +58,7 @@
  [16,'Que lo bonito no termine en una fecha.','Que sigamos cuidando los detalles cada día.'],
  [18,'Toda una vida me parece una ilusión hermosa','si puedo seguir compartiéndola contigo.']]),
  film(3,'Una promesa para las dos',13,tracks[3],'Lo que siento por ti y lo que deseo para nuestro futuro: seguir juntas, de la mano, con amor sincero.',[
- [1,'Desde aquella comida hasta hoy,','has llegado a ser alguien esencial para mí.'],
+ [1,'Desde aquella comida hasta hoy,','has llegado a ser lo más bonito de mi vida.'],
  [4,'Me gusta lo que somos cuando compartimos.','Las conversaciones y la compañía.'],
  [6,'Quiero más desayunos juntas.','Más llamadas y momentos para las dos.'],
  [10,'Quiero aprender a cuidarte mejor.','Escucharte y decirte lo que siento.'],
@@ -78,6 +79,7 @@
  [14,'Verte feliz también me hace feliz.','Tu sonrisa vale muchísimo para mí.'],[15,'Quiero seguir encontrando detalles','que te hagan sentir querida.'],[17,'Nunca planeé enamorarme de ti.','Pero no puedo cambiar este amor tan sincero.'],[22,'Me haces muy feliz y quiero una vida juntas.','Me ilusiona que las dos compartamos este mismo amor.'],[16,'Estas flores guardan una alegría reciente.','Una forma de celebrar tu vida.'],[18,'Y esta serenata tiene tu nombre.','Como tantas canciones que me llevan a ti.'],[clip(2),'Me gusta pensar que todavía vendrán','muchos recuerdos hermosos para las dos.'],[13,'Aún tengo algo más que decirte.','Nuestro siguiente capítulo lo sueño contigo.']])
  ]};
  c.temporadas.splice(0,c.temporadas.length,...films,serie);
+ c.temporadas[2].episodios[0].musicaDesdeInicio=true;
  c.temporadas[3].episodios[0].cierre=c.media.cierreContinuo;
  c.temporadas[4].episodios[2].cierre=c.media.cierreContinuo;
  c.extras=[{titulo:'Nuestra primera conversación',img:foto(1),texto:'Una comida, una presentación y un mensaje de WhatsApp: así comenzó a acercarnos la vida.'},{titulo:'Los desayunos',img:foto(6),texto:'Las ganas de compartir la mesa, conversar y volver a vernos.'},{titulo:'La más bonita del mundo',img:foto(14),texto:'En verdad me hace muy feliz verte feliz.'},{titulo:'Una vida juntas',img:foto(13),texto:'Mi amor es sincero. Quiero seguir construyendo contigo un futuro de compañía y cariño.'}];
