@@ -1020,7 +1020,7 @@
     function showContinuousEnding(then) {
       music?.pause();
       $$("video", player).forEach(v => v.pause());
-      const el = h(`<div class="continuous-ending title-credits show"><video controls playsinline preload="metadata" src="${esc(ep.cierre)}" poster="assets/fotos/anillo-real.webp" aria-label="Mi compañera de vida"></video><button class="credits-back" aria-label="Volver al inicio">${I.back}</button><p class="ending-error" hidden>No se pudo cargar el cierre. <button type="button">Intentar de nuevo</button></p></div>`);
+      const el = h(`<div class="continuous-ending title-credits show"><video controls playsinline preload="metadata" src="${esc(ep.cierre)}" poster="assets/fotos/cierre-inicio.webp" aria-label="Mi compañera de vida"></video><button class="credits-back" aria-label="Volver al inicio">${I.back}</button><p class="ending-error" hidden>No se pudo cargar el cierre. <button type="button">Intentar de nuevo</button></p></div>`);
       player.append(el);
       const video = $("video", el), error = $(".ending-error", el);
       video.volume = Sound.muted ? 0 : vol; video.muted = Sound.muted;
@@ -1258,7 +1258,7 @@
       creditsSong?.pause();
       const p = $("#post"); p.classList.add("show");
       if (C.media.cierreContinuo) {
-        p.innerHTML = `<div class="continuous-ending"><video controls playsinline preload="metadata" src="${esc(C.media.cierreContinuo)}" poster="assets/fotos/anillo-real.webp" aria-label="Mi compañera de vida"></video><a class="btn btn-gray ending-home" href="index.html">Volver al inicio</a></div>`;
+        p.innerHTML = `<div class="continuous-ending"><video controls playsinline preload="metadata" src="${esc(C.media.cierreContinuo)}" poster="assets/fotos/cierre-inicio.webp" aria-label="Mi compañera de vida"></video><a class="btn btn-gray ending-home" href="index.html">Volver al inicio</a></div>`;
         const ending = $("video", p); ending.muted = Sound.muted; ending.volume = Sound.muted ? 0 : 0.8; ending.play().catch(() => {});
         addEventListener("pagehide", () => ending.pause(), { once: true });
         return;
