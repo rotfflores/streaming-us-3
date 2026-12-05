@@ -651,6 +651,7 @@
         <div class="hero-content">
           <div class="hero-kicker"><span class="logo-mono">T</span>${only ? kindName(feat) : "Original"}</div>
           <h1 class="hero-title">${esc(only ? feat.titulo : C.sitio.titulo)}</h1>
+          ${only ? "" : '<p class="hero-birthday" style="margin:0 0 .85rem;font-size:clamp(1.2rem,4.8vw,2rem);font-weight:700;line-height:1.2">Feliz cumpleaños mi amor bonito</p>'}
           <div class="hero-tags"><span class="tag-red">${esc(C.sitio.heroTag)}</span><span class="top10-mini">TOP<b>10</b></span><span>${esc(C.sitio.heroTop)}</span></div>
           <p class="hero-synopsis">${esc(only ? feat.sinopsis : C.sitio.sinopsis)}</p>
           <div class="hero-btns">
