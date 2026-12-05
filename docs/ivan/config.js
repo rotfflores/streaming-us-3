@@ -26,7 +26,7 @@ window.TDN = {
       "Escucharnos con cariño",
       "Acompañarnos en nuestras metas"
     ],
-    "mensajeFinal": "Ivan:\n\nQuise reunir estas imágenes y canciones para hacerte un regalo que puedas volver a abrir cuando quieras. Cada página está pensada para recordarte lo mucho que significas para mí.\n\nEstas fotos y canciones llevan algo que quiero decirte con calma: te amo y valoro tenerte en mi vida. Gracias por estar en los recuerdos que hoy quise reunir para ti. Deseo que al volver a ellos encuentres un abrazo y una razón para sonreír.\n\nQuiero que el cariño de estas páginas también se note cuando cierre la pantalla: escucharte con atención, preguntarte cómo estás, respetar tu voz y dedicarte tiempo. Aprender a expresar lo que siento y reconocer cuando pueda hacerlo mejor.\n\nMe ilusiona conocer tus sueños, compartirte los míos y encontrar planes que nos emocionen a los dos. No necesito inventar el futuro para desear compartir nuevas páginas contigo. Podemos conversar, elegir juntos y disfrutar también los pasos pequeños.\n\nEste regalo no necesita una fecha especial. Es para ti, porque hoy quiero recordarte cuánto significas para mí. Ojalá siempre encontremos maneras de cuidarnos, de reír y de seguir creando recuerdos.\n\nCon todo mi amor,\nCon amor"
+    "mensajeFinal": "Ivan:\n\nQuise reunir estas imágenes y canciones para hacerte un regalo que puedas volver a abrir cuando quieras. Cada página está pensada para recordarte lo mucho que significas para mí.\n\nEstas fotos y canciones llevan algo que quiero decirte con calma: te amo y valoro tenerte en mi vida. Gracias por estar en los recuerdos que hoy quise reunir para ti. Deseo que al volver a ellos encuentres un abrazo y una razón para sonreír.\n\nQuiero que el cariño de estas páginas también se note cuando cierre la pantalla: escucharte con atención, preguntarte cómo estás, respetar tu voz y dedicarte tiempo. Aprender a expresar lo que siento y reconocer cuando pueda hacerlo mejor.\n\nMe ilusiona conocer tus sueños, compartirte los míos y encontrar planes que nos emocionen a los dos. No necesito inventar el futuro para desear compartir nuevas páginas contigo. Podemos conversar, elegir juntos y disfrutar también los pasos pequeños.\n\nEste regalo no necesita una fecha especial. Es para ti, porque hoy quiero recordarte cuánto significas para mí. Ojalá siempre encontremos maneras de cuidarnos, de reír y de seguir creando recuerdos.\n\nCon todo mi amor"
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
@@ -1529,7 +1529,7 @@ window.TDN = {
     ],
     [
       "Recuerdos",
-      "Fotografías y videos personales"
+      "Fotografías personales y paisajes de ambiente"
     ],
     [
       "Banda sonora",
@@ -1546,7 +1546,7 @@ window.TDN = {
     "texto": "Ivan, todavía hay páginas que podemos imaginar juntos.",
     "anuncio": "La siguiente página, contigo",
     "subtitulo": "Que siempre encontremos tiempo para nosotros.",
-    "sorpresa": "Te amo. Con todo mi cariño, Tu amor."
+    "sorpresa": "Te amo. Con todo mi cariño."
   }
 };
 window.TDN.final.carta = () => window.TDN.pareja.mensajeFinal;

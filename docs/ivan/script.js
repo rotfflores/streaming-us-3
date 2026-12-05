@@ -203,7 +203,7 @@
 
   function showLoader(ms, then) {
     let l = $(".loader");
-    if (!l) { l = h('<div class="loader"><div style="position:relative;display:flex;align-items:center;justify-content:center"><div class="spinner"></div><span class="logo-mono" style="position:absolute;font-size:1.6rem">V</span></div></div>'); document.body.append(l); }
+    if (!l) { l = h('<div class="loader"><div style="position:relative;display:flex;align-items:center;justify-content:center"><div class="spinner"></div><span class="logo-mono" style="position:absolute;font-size:1.6rem">T</span></div></div>'); document.body.append(l); }
     requestAnimationFrame(() => l.classList.add("show"));
     if (then) setTimeout(then, ms);
   }
@@ -240,7 +240,7 @@
     const isNew = !lock && !done;
     return `<div class="card" tabindex="0" role="button" data-kind="ep" data-id="${ep.id}" aria-label="${esc(epFull(ep))}">
       <div class="thumb ${img ? "" : "has-ph"} ${isNew ? "has-new" : ""}">${media(img, ep.titulo, ep.id)}
-        <span class="badge-letter">V</span>
+        <span class="badge-letter">T</span>
         <div class="thumb-title"><small>${esc(epCode(ep))}</small>${esc(ep.titulo)}</div>
         ${isNew ? `<span class="tag-new">${isMovie(ep.season) ? "Nueva película" : "Nuevo episodio"}</span>` : ""}
         ${lock ? lockHtml("Completa el episodio anterior") : ""}
@@ -254,7 +254,7 @@
     const isNew = !lock && seasonHasNew(s);
     return `<div class="card" tabindex="0" role="button" data-kind="season" data-id="${s.num}" aria-label="${kindName(s)}: ${esc(s.titulo)}">
       <div class="thumb ${img ? "" : "has-ph"} ${isNew ? "has-new" : ""}">${media(img, s.titulo, "s" + s.num)}
-        <span class="badge-letter">V</span>
+        <span class="badge-letter">T</span>
         ${s.top10 ? '<span class="badge-top10">TOP<b>10</b></span>' : ""}
         <div class="thumb-title"><small>${kindName(s)}</small>${esc(s.titulo)}</div>
         ${isNew ? `<span class="tag-new">${isMovie(s) ? "Nueva película" : "Nuevos episodios"}</span>` : ""}
@@ -265,7 +265,7 @@
     const lock = false;
     return `<div class="card" tabindex="0" role="button" data-kind="final" data-id="final" aria-label="${esc(C.final.titulo)}">
       <div class="thumb ${C.final.imagen ? "" : "has-ph"} ${!lock ? "has-new" : ""}">${media(C.final.imagen, "Final", "final")}
-        <span class="badge-letter">V</span><span class="badge-top10">TOP<b>1</b></span>
+        <span class="badge-letter">T</span><span class="badge-top10">TOP<b>1</b></span>
         <div class="thumb-title"><small>El final</small>${esc(C.final.titulo)}</div>
         ${!lock ? '<span class="tag-new">Disponible ahora</span>' : ""}
         ${lock ? lockHtml("Se desbloquea al terminar todo") : ""}
@@ -274,7 +274,7 @@
   function extraCard(x, i) {
     return `<div class="card" tabindex="0" role="button" data-kind="extra" data-id="${i}" aria-label="${esc(x.titulo)}">
       <div class="thumb ${x.img ? "" : "has-ph"}">${media(x.img, x.titulo, "x" + i)}
-        <span class="badge-letter">V</span>
+        <span class="badge-letter">T</span>
         <div class="thumb-title"><small>Detrás de cámaras</small>${esc(x.titulo)}</div>
       </div></div>`;
   }
@@ -283,7 +283,7 @@
     return `<div class="card top" tabindex="0" role="button" data-kind="season" data-id="${s.num}" aria-label="Top ${rank}: ${esc(s.titulo)}">
       <span class="top-num" aria-hidden="true">${rank}</span>
       <div class="thumb ${s.imagen ? "" : "has-ph"}">${media(s.imagen, s.titulo, "s" + s.num)}
-        <span class="badge-letter">V</span>
+        <span class="badge-letter">T</span>
         <div class="thumb-title"><small>${kindName(s)}</small>${esc(s.titulo)}</div>
         ${lock ? lockHtml("Bloqueado") : ""}
       </div></div>`;
@@ -308,7 +308,7 @@
     const unread = S.notifSeen === sig ? 0 : notes.length;
     const nav = h(`<header class="nav" id="nav">
       <button class="nav-burger" aria-label="Abrir menú">${I.burger}</button>
-      <a href="index.html" class="logo-mono" aria-label="Inicio">V</a>
+      <a href="index.html" class="logo-mono" aria-label="Inicio">T</a>
       <a href="index.html" class="logo full" data-logo="Temporadas de Nosotros"></a>
       <ul class="nav-links">${links.map(([k, l, u]) => `<li><a href="${u}" class="${k === active ? "active" : ""}">${l}</a></li>`).join("")}</ul>
       <div class="nav-right">
@@ -649,7 +649,7 @@
       <section class="hero home-hero" aria-label="Destacado">
         <div class="hero-bg">${heroImg ? media(heroImg, "", "hero") : media("", "Nosotros", "hero")}</div>
         <div class="hero-content">
-          <div class="hero-kicker"><span class="logo-mono">V</span>${only ? kindName(feat) : "Original"}</div>
+          <div class="hero-kicker"><span class="logo-mono">T</span>${only ? kindName(feat) : "Original"}</div>
           <h1 class="hero-title">${esc(only ? feat.titulo : C.sitio.titulo)}</h1>
           <div class="hero-tags"><span class="tag-red">${esc(C.sitio.heroTag)}</span><span class="top10-mini">TOP<b>10</b></span><span>${esc(C.sitio.heroTop)}</span></div>
           <p class="hero-synopsis">${esc(only ? feat.sinopsis : C.sitio.sinopsis)}</p>
@@ -752,7 +752,7 @@
       <section class="hero season-hero">
         <div class="hero-bg">${media(s.imagen, s.titulo, "s" + s.num)}</div>
         <div class="hero-content">
-          <div class="hero-kicker"><span class="logo-mono">V</span>${kindName(s)}</div>
+          <div class="hero-kicker"><span class="logo-mono">T</span>${kindName(s)}</div>
           <h1 class="hero-title">${esc(s.titulo)}</h1>
           <div class="meta season-meta"><span class="match">${C.sitio.coincidencia}% para ti</span>${s.anio ? `<span>${s.anio}</span>` : ""}<span class="age-box">${esc(s.clasificacion || C.sitio.clasificacion)}</span><span>${countLabel(s)}</span><span class="hd">HD</span><span class="hd">5.1</span></div>
           ${s.top10 ? `<div class="hero-tags"><span class="top10-mini">TOP<b>10</b></span><span>Top 10 en momentos inolvidables</span></div>` : ""}
@@ -1126,7 +1126,7 @@
       <section class="hero season-hero">
         <div class="hero-bg">${media(fin.imagen, "Final", "final")}</div>
         <div class="hero-content">
-          <div class="hero-kicker"><span class="logo-mono">V</span>Serie</div>
+          <div class="hero-kicker"><span class="logo-mono">T</span>Serie</div>
           <div class="hero-tags"><span class="tag-red">EL FINAL</span></div>
           <h1 class="hero-title">${esc(fin.titulo)}</h1>
           <div class="meta season-meta"><span class="match">100% para ti</span><span class="age-box">TP</span><span>1 episodio</span><span class="hd">HD</span></div>
@@ -1350,7 +1350,7 @@
       const vals = d.pares.slice(0, 6);
       const deck = shuffle([...vals, ...vals].map((v) => ({ v, k: vals.indexOf(v) })));
       body.innerHTML = `<div class="memory">${deck.map((c, i) => `<button class="mem" data-i="${i}" aria-label="Carta ${i + 1}">
-        <div class="mem-in"><div class="mem-face mem-back"><span class="logo-mono">V</span></div>
+        <div class="mem-in"><div class="mem-face mem-back"><span class="logo-mono">T</span></div>
         <div class="mem-face mem-front">${isImg(c.v) ? `<img src="${esc(c.v)}" alt="">` : esc(c.v)}</div></div></button>`).join("")}</div>
         <div class="moves">Movimientos: <span id="mv">0</span></div>`;
       let open = [], lock = false, matched = 0, moves = 0;
