@@ -689,7 +689,7 @@
       row("top10", "Top series en tu corazón", series.map((x, i) => topCard(x, i + 1)).join(""));
     else rowsEl.innerHTML =
       (continuing.length ? row("continuar", `Continuar viendo como ${esc(pr.name)}`, continuing.map((e) => epCard(e, { progress: true })).join("")) : "") +
-      `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Juegos de nuestra historia</b><small>Trivias, recuerdos y sorpresas · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
+      `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Juegos de nuestra historia</b><small>Memorama de Andrés · Encuentra sus recuerdos en pareja</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
       row("peliculas", "Películas de nosotros", SEASONS.filter(isMovie).map(seasonCard).join("")) +
       row("series", "Series de nosotros", SEASONS.filter((x) => !isMovie(x)).map(seasonCard).join("") + finalCard()) +
       row("top10", "Top 10 en tu corazón hoy", tops.map((s, i) => topCard(s, i + 1)).join("")) +
@@ -1120,7 +1120,7 @@
         </div></section>
       <div class="final-wrap">
         <h2 class="section-title" id="preguntas">Episodio único: tu turno</h2>
-        <p style="color:var(--netflix-gray);margin-top:-.4rem">La familia escribe para ti, Andrés. Dejen aquí palabras que pueda leer cuando sea grande. Responde con el corazón: ${esc(P.nombreA)} leerá cada palabra.</p>
+        <p style="color:var(--netflix-gray);margin-top:-.4rem">La familia escribe para ti, Andrés. Dejen aquí palabras que pueda leer cuando sea grande. Escriban con cariño: estas palabras quedarán guardadas en este navegador.</p>
         <form id="qForm" novalidate>${fin.preguntas.map((q, i) => `
           <div class="q-card"><span class="qn">${i + 1}</span><label for="q${i}">${esc(q)}</label>
           <textarea id="q${i}" maxlength="1200" placeholder="Escribe aquí…">${esc(saved[i] || "")}</textarea></div>`).join("")}
