@@ -1,0 +1,18 @@
+.home-hero .hero-bg img { object-position:center 35%; }
+.scene .media-wrap img,.scene .media-wrap video { object-fit:contain; background:#080808; }
+.thumb img,.ep-thumb img { object-position:center; }
+.games-page .games-grid.arcade-grid { grid-template-columns:repeat(auto-fit,minmax(220px,300px)); }
+[hidden] { display:none !important; }
+.subtitle { bottom:20%; font-family:Arial,sans-serif; font-weight:600; font-size:clamp(1.2rem,2.8vw,2rem); line-height:1.35; text-shadow:0 2px 5px #000,0 0 18px #000; }
+.player.controls-on .subtitle { bottom:29%; }
+@media(max-width:600px) { .home-hero .hero-bg img { content:url('assets/fotos/foto-10.webp'); object-position:center 30%; } }
+
+@media(max-width:600px){
+ .home-hero{min-height:0;background:var(--netflix-black)}
+ .home-hero .hero-bg{bottom:auto;height:390px;animation:none}
+ .home-hero .hero-bg img{object-position:center 45%}
+ .home-hero::before{background:none}
+ .home-hero .hero-bg::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,var(--netflix-black))}
+ .home-hero .hero-content{padding-top:295px;padding-bottom:75px}
+ .home-hero .hero-synopsis{-webkit-line-clamp:initial}
+}
