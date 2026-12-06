@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=chulo79-1">
+  <link rel="stylesheet" href="styles.css?v=chulo79-7meses">
   <style>
     /* Boleto imprimible con QR. Tamaño pensado para media carta / A5 horizontal. */
     body { animation: none; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; padding: 2rem 16px; }
@@ -38,10 +38,10 @@
       .ticket { box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; grid-template-columns: 1fr 250px; }
     }
   </style>
-  <script src="config.js?v=chulo79-1"></script>
+  <script src="config.js?v=chulo79-7meses"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-  <link rel="stylesheet" href="cliente.css?v=chulo79-1">
-  <script src="cliente.js?v=chulo79-1" defer></script>
+  <link rel="stylesheet" href="cliente.css?v=chulo79-7meses">
+  <script src="cliente.js?v=chulo79-7meses" defer></script>
 </head>
 <body>
   <div class="ticket">
@@ -76,7 +76,7 @@
       const url = C.sitio.url || location.href.replace(/imprimible\.html.*$/, "index.html");
       document.getElementById("url").textContent = "Enlace del QR: " + url + (C.sitio.url ? "" : "  ← [PENDIENTE] define sitio.url en config.js");
       document.getElementById("who").textContent = "Para " + P.nombreB;
-      document.getElementById("sub").textContent = "Cuatro películas y una serie dedicadas a mi viejito chulo.";
+      document.getElementById("sub").textContent = "Felices 7 meses, mi viejito chulo. Cuatro películas y una serie para celebrar lo nuestro.";
       document.getElementById("date").textContent = C.acceso.estreno ? new Date(C.acceso.estreno).toLocaleString("es", { dateStyle: "medium", timeStyle: "short" }) : "Ya disponible";
       document.getElementById("seasons").textContent = "4 películas · 1 serie";
       document.getElementById("age").textContent = C.sitio.clasificacion + " Amor";

@@ -8,7 +8,7 @@ window.TDN = {
     ],
     "apodo": "Mi viejito chulo",
     "fechaInicio": "",
-    "aniversario": "",
+    "aniversario": "7 meses",
     "anioInicio": "",
     "anios": 0,
     "fechaCodigo": "",
@@ -81,10 +81,10 @@ window.TDN = {
     "coincidencia": 100,
     "clasificacion": "TP",
     "clasificacionTexto": "Hecho con todo mi amor",
-    "heroTag": "UN REGALO ESPECIAL PARA TI",
-    "heroTop": "Nuestro amor en primera fila",
+    "heroTag": "FELICES 7 MESES",
+    "heroTop": "Siete meses de nosotros",
     "estrenoTexto": "4 películas y 1 serie para mi viejito chulo",
-    "sinopsis": "Mi viejito chulo, este regalo guarda un te amo en cada capítulo. Cuatro películas y una serie para celebrar el cariño, agradecer que estés en mi vida y soñar con todo lo que aún podemos compartir.",
+    "sinopsis": "Mi viejito chulo, cumplimos 7 meses juntos y este regalo guarda un te amo en cada capítulo. Cuatro películas y una serie para celebrar el cariño, agradecer que estés en mi vida y soñar con todo lo que aún podemos compartir.",
     "generos": [
       "Amor",
       "Detalles",
@@ -132,7 +132,7 @@ window.TDN = {
               "img": "assets/fotos/foto-03.webp",
               "texto": [
                 "Mi viejito chulo,",
-                "esta historia está hecha para ti."
+                "hoy celebramos 7 meses juntos."
               ]
             },
             {
@@ -281,8 +281,8 @@ window.TDN = {
             {
               "img": "assets/fotos/foto-03.webp",
               "texto": [
-                "Mi amor por ti merece atención,",
-                "ternura y detalles, hoy y siempre."
+                "Después de estos 7 meses,",
+                "quiero seguir cuidando cada detalle contigo."
               ]
             }
           ],
@@ -536,8 +536,8 @@ window.TDN = {
             {
               "img": "assets/fotos/foto-01.webp",
               "texto": [
-                "Hoy quiero detenerme",
-                "para decirte algo con cariño."
+                "Hoy celebramos nuestros 7 meses",
+                "y quiero decirte algo con cariño."
               ]
             },
             {
@@ -749,7 +749,7 @@ window.TDN = {
     "etiqueta": "ESTA HISTORIA CONTINUARÁ",
     "texto": "Mi viejito chulo, todavía nos quedan recuerdos por crear.",
     "anuncio": "Nuestro próximo capítulo",
-    "subtitulo": "Más detalles, más sueños y tiempo para nosotros.",
+    "subtitulo": "7 meses juntos y muchos capítulos por escribir.",
     "sorpresa": "Mi deseo es seguir construyendo un amor bonito contigo. Te amo."
   }
 };
