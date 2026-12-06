@@ -1,0 +1,9 @@
+/* Ajustes exclusivos de este pedido. */
+.scene .media-wrap img { object-fit: contain; }
+.scene-card { align-items: flex-end; padding-bottom: 17vh; font-size: clamp(1.3rem, 3.4vw, 2.6rem); text-shadow: 0 2px 8px #000, 0 0 28px #000; }
+.scene-card p { background: #0008; border-radius: 12px; padding: .5em .75em; }
+.hero-bg .media-img { object-position: center; }
+.letter { white-space: pre-wrap; }
+@media (max-width: 600px) {
+  .home-hero .hero-synopsis { font-size: .92rem; line-height: 1.5; }
+}
