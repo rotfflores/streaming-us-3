@@ -369,8 +369,8 @@
   function footer() {
     return `<footer class="footer">
       <ul><li>Preguntas frecuentes del amor</li><li>Centro de ayuda (abrazos)</li><li>Términos de nosotros</li><li>Privacidad: solo dos</li>
-      <li>Preferencias de besos</li><li>Información corporativa: ${esc(P.ciudad)}</li><li>Contáctanos: al oído</li><li>Avisos legales</li></ul>
-      <p>© ${P.anioInicio}–${new Date().getFullYear()} ${esc(P.nombreA)} & ${esc(P.nombreB)} · Temporadas de Nosotros</p></footer>`;
+      <li>Preferencias de besos</li><li>Hecho para Samantha</li><li>Contáctanos: al oído</li><li>Avisos legales</li></ul>
+      <p>© ${new Date().getFullYear()} ${esc(P.nombreA)} & ${esc(P.nombreB)} · Temporadas de Nosotros</p></footer>`;
   }
 
   /* ================= 8. FILAS, HOVER-POP Y MODAL ================= */
@@ -1566,7 +1566,7 @@
       $("#app").innerHTML = `<main class="games-page">
         <header class="games-header"><span class="inter-kicker">Una serie para jugar</span><h1>Juegos de nosotros</h1>
           <p>Juega cuando quieras, sin interrumpir las películas ni las series.</p></header>
-        <h2 class="games-section-title">Para jugar ahora</h2>
+        ${arcades.length ? '<h2 class="games-section-title">Para jugar ahora</h2>' : ''}
         <div class="games-grid arcade-grid">${arcades.map((item) => `<a class="game-card" href="juegos.html?arcade=${item.id}">
           <span class="game-card-art">${media(item.img, item.name, item.id)}<span class="game-card-badge">${esc(item.type)}</span></span>
           <span class="game-card-copy"><small>${esc(item.desc)}</small><strong>${esc(item.name)}</strong><span>Jugar ahora ${I.right}</span></span></a>`).join("")}</div>
@@ -1622,7 +1622,7 @@
     x.font = '170px "Bebas Neue", Arial Narrow, sans-serif'; x.fillText("T", 300, 250);
     x.font = 'bold 40px Arial, sans-serif'; x.fillText(`${P.nombreB.slice(0, 14)}`, 300, 390);
     x.font = '30px Arial, sans-serif'; x.fillText(`& ${P.nombreA.slice(0, 16)}`, 300, 440);
-    x.font = 'bold 26px Arial, sans-serif'; x.fillStyle = "#E50914"; x.fillRect(220, 490, 160, 44); x.fillStyle = "#fff"; x.fillText(String(P.anioInicio), 300, 513);
+    x.font = 'bold 26px Arial, sans-serif'; x.fillStyle = "#E50914"; x.fillRect(220, 490, 160, 44); x.fillStyle = "#fff"; x.fillText("2 AÑOS", 300, 513);
     return cv.toDataURL("image/jpeg", 0.85);
   }
 
