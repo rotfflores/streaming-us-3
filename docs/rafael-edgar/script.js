@@ -123,12 +123,12 @@
   /* ================= 3. ACCESO ================= */
   const estrenoTime = () => (C.acceso.estreno ? new Date(C.acceso.estreno).getTime() : 0);
   const estrenoOk = () => !estrenoTime() || Date.now() >= estrenoTime();
-  const authOk = () => !C.acceso.password || ls.get("rafael_edgar_auth") === norm(C.acceso.password);
+  const authOk = () => !C.acceso.password || [ls.get("rafael_edgar_auth"), ss.get("rafael_edgar_auth")].includes(norm(C.acceso.password));
 
   // Devuelve false si redirige. Orden: estreno → intro → contraseña → perfil
   function gate(page) {
     if (page === "splash") return true;
-    const goTo = (u) => { location.replace(u); return false; };
+    const goTo = (u) => { const target = new URL(u, location.href); target.searchParams.set("acceso", "20261206-2"); location.replace(target.href); return false; };
     const here = (location.pathname.split("/").pop() || "index.html") + location.search;
     if (!estrenoOk()) return goTo("splash.html");
     if (!ss.get("rafael_edgar_intro")) { if (page !== "home") ss.set("rafael_edgar_return", here); return goTo("splash.html"); }
@@ -576,7 +576,7 @@
       Sound.tadum();
       setTimeout(() => { $("#start").remove(); $("#tadum").classList.add("run"); }, 220);
       ss.set("rafael_edgar_intro", 1);
-      setTimeout(() => (location.href = authOk() ? "profiles.html" : "password.html"), 5000);
+      setTimeout(() => (location.href = authOk() ? "profiles.html?acceso=20261206-2" : "password.html?acceso=20261206-2"), 5000);
     };
     $("#go").onclick = start;
     $("#splash").addEventListener("click", (e) => { if (!e.target.closest(".splash-mute")) start(); });
@@ -590,9 +590,10 @@
       <form class="auth-box" novalidate>
         <h1>Contenido exclusivo</h1>
         <p>Esta serie solo está disponible para una persona en el mundo. Introduce la contraseña para continuar.</p>
-        <div class="field" id="f"><input type="password" id="pw" placeholder=" " autocomplete="off" autocapitalize="off" spellcheck="false"><label for="pw">Contraseña</label></div>
+        <div class="field" id="f"><input type="password" id="pw" placeholder=" " autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><label for="pw">Contraseña</label></div>
         <div class="field-err">Contraseña incorrecta. Inténtalo de nuevo.</div>
         <button class="btn btn-red" type="submit">Entrar</button>
+        <button class="password-visibility" type="button" id="showPassword" aria-pressed="false" aria-controls="pw">Mostrar contraseña</button>
         <div class="auth-foot">¿No la recuerdas? <button type="button" id="hint">Ver pista</button><p id="hintText" hidden style="color:#b3b3b3"></p></div>
       </form></div>`;
     renderLogos();
@@ -601,12 +602,14 @@
     $(".auth-box").addEventListener("submit", async (e) => {
       e.preventDefault();
       const ok = norm(pw.value);
-      if (ok === norm(C.acceso.password) || (C.acceso.demo && pw.value.trim())) {
+      if ([C.acceso.password, ...(C.acceso.passwordAliases || [])].some(value => norm(value) === ok) || (C.acceso.demo && pw.value.trim())) {
         ls.set("rafael_edgar_auth", norm(C.acceso.password));
-        showLoader(900, () => (location.href = "profiles.html"));
+        ss.set("rafael_edgar_auth", norm(C.acceso.password));
+        showLoader(900, () => (location.href = "profiles.html?acceso=20261206-2"));
       } else { f.classList.add("err"); $(".auth-box").classList.add("shake"); setTimeout(() => $(".auth-box").classList.remove("shake"), 500); }
     });
     pw.addEventListener("input", () => f.classList.remove("err"));
+    $("#showPassword").onclick = (e) => { const show = pw.type === "password"; pw.type = show ? "text" : "password"; e.currentTarget.textContent = show ? "Ocultar contraseña" : "Mostrar contraseña"; e.currentTarget.setAttribute("aria-pressed", String(show)); };
     $("#hint").onclick = () => { const p = $("#hintText"); p.hidden = false; p.textContent = "Pista: " + C.acceso.pistaPassword; };
   }
 
