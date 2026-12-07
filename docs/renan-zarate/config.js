@@ -76,7 +76,7 @@ window.TDN = {
       "you! — LANY"
     ],
     "musica": "assets/audio/cancion-personalizada-climax.mp3",
-    "videoFinal": "assets/video/todas-las-vidas-familia.mp4",
+    "videoFinal": "assets/video/todas-las-vidas-seis.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -624,12 +624,12 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/video/recuerdo-familia-completo.mp4",
+              "img": "assets/video/familia-los-seis.mp4",
               "texto": [
                 "Ray, Diana, Natalia y Marcin: qué alegría compartir la vida con ustedes.",
                 "Los seis seguimos sumando momentos a esta historia."
               ],
-              "poster": "assets/fotos/recuerdo-familia.jpg"
+              "poster": "assets/fotos/familia-los-seis.jpg"
             },
             {
               "img": "assets/fotos/foto-13.webp",
@@ -688,6 +688,14 @@ window.TDN = {
               "texto": [
                 "Ray y Diana tienen sus propios caminos.",
                 "Natalia y Marcin ya son también parte de nuestra familia."
+              ]
+            },
+            {
+              "img": "assets/video/familia-los-seis.mp4",
+              "poster": "assets/fotos/familia-los-seis.jpg",
+              "texto": [
+                "Los seis, compartiendo el camino.",
+                "Renan, Blanca Laura, Ray, Diana, Natalia y Marcin: nuestra familia."
               ]
             },
             {
