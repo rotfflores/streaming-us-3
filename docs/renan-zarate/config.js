@@ -48,7 +48,7 @@ window.TDN = {
     "postCreditos": "assets/fotos/foto-06.webp",
     "t0": "assets/fotos/foto-16.webp",
     "t1": "assets/fotos/foto-06.webp",
-    "t2": "assets/fotos/foto-08.webp",
+    "t2": "assets/fotos/foto-11.webp",
     "t3": "assets/fotos/foto-17.webp",
     "t4": "assets/fotos/foto-02.webp",
     "t5": "assets/fotos/foto-19.webp",
@@ -62,7 +62,7 @@ window.TDN = {
       "assets/audio/wind-beneath-my-wings-climax.mp3",
       "assets/audio/a-thousand-years-climax.mp3",
       "assets/audio/just-the-way-you-are-climax.mp3",
-      "assets/audio/cant-help-falling-in-love-climax.mp3",
+      "assets/audio/words-fr-david-climax.mp3",
       "assets/audio/lover-climax.mp3",
       "assets/audio/you-lany-climax.mp3"
     ],
@@ -71,12 +71,12 @@ window.TDN = {
       "Wind Beneath My Wings — Bette Midler",
       "A Thousand Years — Christina Perri",
       "Just the Way You Are — Bruno Mars",
-      "Can’t Help Falling in Love — Elvis Presley",
+      "Words — F. R. David",
       "Lover — Taylor Swift",
       "you! — LANY"
     ],
     "musica": "assets/audio/cancion-personalizada-climax.mp3",
-    "videoFinal": "assets/video/todas-las-vidas.mp4",
+    "videoFinal": "assets/video/todas-las-vidas-familia.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -98,7 +98,7 @@ window.TDN = {
     "clasificacionTexto": "Amor, amistad y familia",
     "heroTag": "33 ANIVERSARIO",
     "heroTop": "Nuestra historia favorita",
-    "sinopsis": "Renan y Blanca Laura: de una clase de esgrima a 33 años juntos. Cuatro películas y una serie sobre su amistad, Ray y Diana, los viajes y la promesa de elegirse en todas las vidas.",
+    "sinopsis": "Renan y Blanca Laura: 33 años juntos. Cuatro películas y una serie sobre su amor, Ray y Diana, Natalia y Marcin, los viajes en familia y la compañía de sus tres gatitos.",
     "generos": [
       "Romance",
       "Familia",
@@ -115,8 +115,8 @@ window.TDN = {
       "anio": "33 años juntos",
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-16.webp",
-      "musica": "assets/audio/cant-help-falling-in-love-climax.mp3",
-      "cancion": "Can’t Help Falling in Love — Elvis Presley",
+      "musica": "assets/audio/words-fr-david-climax.mp3",
+      "cancion": "Words — F. R. David",
       "top10": true,
       "sinopsis": "Dos escuelas vecinas, una clase de esgrima y la casualidad que cambió nuestras vidas.",
       "creditos": [
@@ -192,8 +192,8 @@ window.TDN = {
               ]
             }
           ],
-          "musica": "assets/audio/cant-help-falling-in-love-climax.mp3",
-          "cancion": "Can’t Help Falling in Love — Elvis Presley"
+          "musica": "assets/audio/words-fr-david-climax.mp3",
+          "cancion": "Words — F. R. David"
         }
       ]
     },
@@ -292,11 +292,11 @@ window.TDN = {
       "titulo": "Un 24 de octubre",
       "anio": "33 años juntos",
       "clasificacion": "TP",
-      "imagen": "assets/fotos/foto-08.webp",
+      "imagen": "assets/fotos/foto-11.webp",
       "musica": "assets/audio/a-thousand-years-climax.mp3",
       "cancion": "A Thousand Years — Christina Perri",
       "top10": true,
-      "sinopsis": "33 años de matrimonio, Ray y Diana, y una familia que sigue cerca aunque cambie la distancia.",
+      "sinopsis": "33 años de matrimonio, Ray y Diana, Natalia y Marcin: una familia que sigue creciendo y compartiendo la vida.",
       "creditos": [
         [
           "Protagonistas",
@@ -309,13 +309,17 @@ window.TDN = {
         [
           "Encuentro",
           "Esgrima · Universidad Autónoma de Puebla"
+        ],
+        [
+          "También son familia",
+          "Natalia y Marcin"
         ]
       ],
       "episodios": [
         {
           "titulo": "Un 24 de octubre",
-          "descripcion": "Un 24 de octubre nos casamos. Una fecha que se volvió parte de nuestra historia para siempre.",
-          "duracion": 96,
+          "descripcion": "La alegría de ser familia: los seis, con un lugar propio en esta historia.",
+          "duracion": 104,
           "escenas": [
             {
               "img": "assets/ambiente/anillos.webp",
@@ -366,6 +370,27 @@ window.TDN = {
                 "Miro a nuestra familia y siento una gratitud enorme.",
                 "Lo que empezó con dos personas aprendió a abrazar muchas más."
               ]
+            },
+            {
+              "img": "assets/fotos/foto-11.webp",
+              "texto": [
+                "Natalia y Marcin también son parte de nuestra familia.",
+                "Qué alegría compartir esta historia con ellos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-07.webp",
+              "texto": [
+                "Ray, Diana, Natalia y Marcin: nuestra familia crece con ustedes.",
+                "Nos hace felices encontrarnos y seguir creando recuerdos los seis."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-13.webp",
+              "texto": [
+                "Cada uno tiene ya un lugar en nuestro corazón.",
+                "Gracias por todo lo que aportan a esta familia."
+              ]
             }
           ],
           "musica": "assets/audio/a-thousand-years-climax.mp3",
@@ -402,7 +427,7 @@ window.TDN = {
         {
           "titulo": "Todas las vidas",
           "descripcion": "Me encanta viajar contigo. Descubrir lugares maravillosos se vuelve mejor si los descubrimos juntos.",
-          "duracion": 96,
+          "duracion": 104,
           "escenas": [
             {
               "img": "assets/fotos/foto-01.webp",
@@ -426,11 +451,24 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/video/recuerdo-02.mp4",
-              "poster": "assets/fotos/video-02.jpg",
+              "img": "assets/fotos/gatito-01.webp",
               "texto": [
                 "Ahora vivimos los dos solos.",
-                "Nos acompañan Manchas, Ronco y Elmer, nuestros tres gatitos."
+                "Y nuestros tres gatitos llenan la casa de compañía."
+              ]
+            },
+            {
+              "img": "assets/fotos/gatito-02.webp",
+              "texto": [
+                "Manchas, Ronco y Elmer también son parte de nuestra historia.",
+                "Su compañía hace más cálidos nuestros días."
+              ]
+            },
+            {
+              "img": "assets/fotos/gatito-03.webp",
+              "texto": [
+                "La felicidad también está en estos momentos pequeños.",
+                "En volver a casa y encontrarnos acompañados."
               ]
             },
             {
@@ -447,6 +485,14 @@ window.TDN = {
                 "Si el destino me diera otra vida, te buscaría de nuevo.",
                 "Volvería a intentar ser tu mejor amigo."
               ]
+            },
+            {
+              "img": "assets/video/recuerdo-02.mp4",
+              "texto": [
+                "Hay recuerdos que siguen acompañándonos.",
+                "Y muchos más que todavía queremos crear juntos."
+              ],
+              "poster": "assets/fotos/video-02.jpg"
             },
             {
               "img": "assets/fotos/foto-16.webp",
@@ -471,7 +517,7 @@ window.TDN = {
       "musica": "assets/audio/wind-beneath-my-wings-climax.mp3",
       "cancion": "Wind Beneath My Wings — Bette Midler",
       "top10": false,
-      "sinopsis": "Tres capítulos sobre la gratitud, la familia y todo lo que aún queremos vivir juntos.",
+      "sinopsis": "Tres capítulos sobre gratitud, viajes y la familia que formamos con Ray, Diana, Natalia y Marcin, junto a nuestros tres gatitos.",
       "creditos": [
         [
           "Protagonistas",
@@ -484,13 +530,17 @@ window.TDN = {
         [
           "Compañía en casa",
           "Manchas, Ronco y Elmer"
+        ],
+        [
+          "También son familia",
+          "Natalia y Marcin"
         ]
       ],
       "episodios": [
         {
           "titulo": "Gracias por quedarte",
           "descripcion": "Gracias por compartir conmigo la vida tal y como es. Con sus dificultades y con sus días de alegría.",
-          "duracion": 78,
+          "duracion": 90,
           "escenas": [
             {
               "img": "assets/fotos/foto-06.webp",
@@ -522,6 +572,13 @@ window.TDN = {
               ]
             },
             {
+              "img": "assets/fotos/foto-11.webp",
+              "texto": [
+                "Gracias, Natalia y Marcin, por formar parte de esta familia.",
+                "Esta historia también tiene un lugar para ustedes."
+              ]
+            },
+            {
               "img": "assets/fotos/foto-03.webp",
               "texto": [
                 "Quiero seguir encontrando razones para reír contigo.",
@@ -543,7 +600,7 @@ window.TDN = {
         {
           "titulo": "El mundo contigo",
           "descripcion": "Viajar contigo es una de mis formas favoritas de estar vivo. Descubrimos lugares y nos llevamos recuerdos para compartir.",
-          "duracion": 78,
+          "duracion": 90,
           "escenas": [
             {
               "img": "assets/fotos/foto-11.webp",
@@ -567,11 +624,18 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/video/recuerdo-03.mp4",
-              "poster": "assets/fotos/video-03.jpg",
+              "img": "assets/video/recuerdo-familia-completo.mp4",
               "texto": [
-                "Ray y Diana viven ahora en Varsovia.",
-                "Qué alegría poder seguir compartiendo la vida con ellos."
+                "Ray, Diana, Natalia y Marcin: qué alegría compartir la vida con ustedes.",
+                "Los seis seguimos sumando momentos a esta historia."
+              ],
+              "poster": "assets/fotos/recuerdo-familia.jpg"
+            },
+            {
+              "img": "assets/fotos/foto-13.webp",
+              "texto": [
+                "Viajar también nos regala la oportunidad de encontrarnos.",
+                "Lo más bonito es poder estar los seis juntos."
               ]
             },
             {
@@ -596,28 +660,34 @@ window.TDN = {
         {
           "titulo": "Lo que viene",
           "descripcion": "Ahora la casa tiene un ritmo distinto. Estamos nosotros y nuestros tres gatitos.",
-          "duracion": 78,
+          "duracion": 90,
           "escenas": [
             {
-              "img": "assets/fotos/foto-16.webp",
+              "img": "assets/fotos/gatito-01.webp",
               "texto": [
                 "Ahora la casa tiene un ritmo distinto.",
                 "Estamos nosotros y nuestros tres gatitos."
               ]
             },
             {
-              "img": "assets/ambiente/cielo.webp",
-              "poster": "",
+              "img": "assets/fotos/gatito-02.webp",
               "texto": [
                 "Manchas, Ronco y Elmer también forman parte de esta etapa.",
                 "La vida sigue encontrando nuevas maneras de acompañarnos."
               ]
             },
             {
-              "img": "assets/fotos/foto-04.webp",
+              "img": "assets/fotos/gatito-03.webp",
               "texto": [
-                "Nuestros hijos tienen sus propios caminos.",
-                "Y nosotros seguimos llevando a Ray y Diana en el corazón."
+                "Cada uno a su manera, nos hacen compañía.",
+                "Qué bonito tenerlos en casa."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-07.webp",
+              "texto": [
+                "Ray y Diana tienen sus propios caminos.",
+                "Natalia y Marcin ya son también parte de nuestra familia."
               ]
             },
             {
@@ -651,19 +721,34 @@ window.TDN = {
   ],
   "extras": [
     {
-      "titulo": "Nuestra familia",
-      "imagen": "assets/fotos/foto-04.webp",
-      "texto": "Ray y Diana: qué afortunados somos de que sean nuestros hijos."
+      "titulo": "Los seis, en familia",
+      "img": "assets/fotos/foto-11.webp",
+      "texto": "Renan, Blanca Laura, Ray, Diana, Natalia y Marcin: una familia que sigue creando recuerdos."
     },
     {
-      "titulo": "Siempre cerca",
-      "imagen": "assets/fotos/foto-14.webp",
-      "texto": "La familia encuentra maneras de seguir compartiendo, también a la distancia."
+      "titulo": "Juntos por el mundo",
+      "img": "assets/fotos/foto-07.webp",
+      "texto": "Nos hace felices compartir el camino los seis."
     },
     {
-      "titulo": "Lo cotidiano",
-      "imagen": "assets/fotos/foto-16.webp",
-      "texto": "La vida de hoy: nosotros dos y la compañía de Manchas, Ronco y Elmer."
+      "titulo": "Un lugar para cada uno",
+      "img": "assets/fotos/foto-13.webp",
+      "texto": "Natalia y Marcin ya son de la familia."
+    },
+    {
+      "titulo": "Manchas, Ronco y Elmer",
+      "img": "assets/fotos/gatito-01.webp",
+      "texto": "Nuestros tres gatitos llenan de compañía la casa."
+    },
+    {
+      "titulo": "La compañía de cada día",
+      "img": "assets/fotos/gatito-02.webp",
+      "texto": "Los pequeños momentos también son parte de nuestra historia."
+    },
+    {
+      "titulo": "Nuestro hogar",
+      "img": "assets/fotos/gatito-03.webp",
+      "texto": "Gracias por hacer más cálidos nuestros días."
     }
   ],
   "arcades": [
@@ -676,7 +761,7 @@ window.TDN = {
     "preguntas": [
       "¿Qué recuerdas con más cariño de aquella etapa en esgrima?",
       "¿Qué tarde juntos te gustaría volver a vivir?",
-      "¿Qué te hace sentir más agradecimiento al pensar en Ray y Diana?",
+      "¿Qué recuerdo de los seis te hace sentir más agradecimiento por esta familia?",
       "¿Qué lugar te gustaría que descubrieran juntos en su próximo viaje?",
       "¿Qué promesa quieres llevar a la siguiente etapa de su historia?"
     ]
@@ -699,12 +784,16 @@ window.TDN = {
       "Ray y Diana"
     ],
     [
+      "También son familia",
+      "Natalia y Marcin"
+    ],
+    [
       "Compañía en casa",
       "Manchas, Ronco y Elmer"
     ],
     [
       "Banda sonora",
-      "Nuestra canción · audio proporcionado por el cliente · Wind Beneath My Wings — Bette Midler · A Thousand Years — Christina Perri · Just the Way You Are — Bruno Mars · Can’t Help Falling in Love — Elvis Presley · Lover — Taylor Swift · you! — LANY"
+      "Nuestra canción · audio proporcionado por el cliente · Wind Beneath My Wings — Bette Midler · A Thousand Years — Christina Perri · Just the Way You Are — Bruno Mars · Words — F. R. David · Lover — Taylor Swift · you! — LANY"
     ],
     [
       "Continuará",
@@ -720,4 +809,4 @@ window.TDN = {
     "sorpresa": "Por muchas tardes más, juntos."
   }
 };
-window.TDN.final.carta = (r) => "Renan y Blanca Laura:\n\nHay historias que empiezan con una gran declaración. La suya comenzó con dos escuelas vecinas, una inscripción a esgrima y una imagen que no se olvida: Blanca Laura sentada en el piso, en el lugar donde ya entrenaba.\n\nLa amistad fue el primer hogar de este amor. Vinieron las risas, los entrenamientos y las caminatas a casa. Las visitas de todas las tardes y ese deseo tan sencillo, tan enorme, de alargar el tiempo para seguir juntos. A veces platicando; a veces, simplemente estando.\n\nUn 24 de octubre se casaron. Hoy son 33 años de una vida compartida que no necesita parecer perfecta para ser valiosa. Han conocido las dificultades y también la alegría de gozar al máximo. Cada etapa forma parte de lo que han construido.\n\nRay y Diana son uno de los regalos más valiosos de esta historia. Qué afortunados de que hayan sido ellos sus hijos. Ahora viven en Varsovia; la familia conserva su lugar aunque cambien los caminos, las casas y la distancia.\n\nQuedan las fotografías, los viajes y el gusto de descubrir lugares maravillosos juntos. También queda la casa de hoy, con Manchas, Ronco y Elmer, y una nueva oportunidad para disfrutar su compañía de otra manera.\n\nQue la próxima etapa tenga más conversaciones sin prisa, nuevas rutas, encuentros con la familia y muchas razones para agradecer. Que la amistad del principio siga teniendo un lugar en cada día.\n\nY que esta promesa siga acompañándolos: «Si el destino me diera otra vida, te buscaría de nuevo y volvería a buscar ser tu mejor amigo para que terminemos juntos todas las veces y todas las vidas».\n\nPor estos 33 años. Por todas las tardes que aún quedan. Por ustedes." + "\n\nLo que quieren llevar a la próxima etapa:\n" + r.map((v,i)=>v ? (i+1)+". "+v : "").filter(Boolean).join("\n");
+window.TDN.final.carta = (r) => "Renan y Blanca Laura:\n\nHay historias que empiezan con una gran declaración. La suya comenzó con dos escuelas vecinas, una inscripción a esgrima y una imagen que no se olvida: Blanca Laura sentada en el piso, en el lugar donde ya entrenaba.\n\nLa amistad fue el primer hogar de este amor. Vinieron las risas, los entrenamientos y las caminatas a casa. Las visitas de todas las tardes y ese deseo tan sencillo, tan enorme, de alargar el tiempo para seguir juntos. A veces platicando; a veces, simplemente estando.\n\nUn 24 de octubre se casaron. Hoy son 33 años de una vida compartida que no necesita parecer perfecta para ser valiosa. Han conocido las dificultades y también la alegría de gozar al máximo. Cada etapa forma parte de lo que han construido.\n\nRay y Diana son uno de los regalos más valiosos de esta historia. Qué afortunados de que hayan sido ellos sus hijos. Natalia y Marcin ya son también parte de la familia. Qué alegría poder compartir con ellos el camino, los encuentros y las fotografías donde están los seis. Ahora Ray y Diana viven en Varsovia; la familia conserva su lugar aunque cambien los caminos, las casas y la distancia.\n\nQuedan las fotografías, los viajes y el gusto de descubrir lugares maravillosos juntos. También queda la casa de hoy, con Manchas, Ronco y Elmer, y una nueva oportunidad para disfrutar su compañía de otra manera.\n\nQue la próxima etapa tenga más conversaciones sin prisa, nuevas rutas, encuentros con la familia y muchas razones para agradecer. Que la amistad del principio siga teniendo un lugar en cada día.\n\nY que esta promesa siga acompañándolos: «Si el destino me diera otra vida, te buscaría de nuevo y volvería a buscar ser tu mejor amigo para que terminemos juntos todas las veces y todas las vidas».\n\nPor estos 33 años. Por todas las tardes que aún quedan. Por ustedes." + "\n\nLo que quieren llevar a la próxima etapa:\n" + r.map((v,i)=>v ? (i+1)+". "+v : "").filter(Boolean).join("\n");
