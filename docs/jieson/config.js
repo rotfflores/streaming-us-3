@@ -3,7 +3,7 @@
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
    Envía: n/a (→ "Quien te ama"). Recibe: Jieson ("Jieson mi amor"). Aniversario: n/a. Contraseña: amor.
    Sin historia del cliente: textos románticos generales a partir de las fotos y las letras de las canciones.
-   25 fotos del cliente (assets/fotos/v) + 5 videos (combi, felices, girasoles, gasolinera, beso; sin audio)
+   25 fotos del cliente (assets/fotos/v) + 6 videos (combi, felices, girasoles, gasolinera, beso, sorpresa; sin audio)
    + 20 animaciones hechas para este pedido + 1 clip de stock (atardecer).
    Canciones del cliente, cada una desde su clímax: Pero Te Conocí (Reik), Hasta Mi Último Día,
    Amor Sincero (Grupo Bryndis), Mi Amor Por Ti.
@@ -233,10 +233,11 @@ window.TDN = (function () {
           recompensa: "Cupón: una película juntos, tú eliges 🍿"
         },
         {
-          titulo: "Hasta Donde Seamos Felices", duracion: 72,
+          titulo: "Hasta Donde Seamos Felices", duracion: 86,
           descripcion: "El capítulo que estamos escribiendo.",
           escenas: [
             V("felices", "Que la vida nos lleve", "a donde seamos felices."),
+            V("sorpresa", "Cada sorpresa a tu lado", "me llena el corazón. 🎈"),
             Fv("p05", "Contigo quiero", "todas mis mañanas."),
             V("girasoles", "Y que nunca falten", "los besos y las flores. 🌻"),
             Fv("p02", "Tú y yo,", "para siempre."),
