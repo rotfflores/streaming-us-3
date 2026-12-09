@@ -3,7 +3,7 @@
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
    Envía: n/a (→ "Quien te ama"). Recibe: Jieson ("Jieson mi amor"). Aniversario: n/a. Contraseña: amor.
    Sin historia del cliente: textos románticos generales a partir de las fotos y las letras de las canciones.
-   25 fotos del cliente (assets/fotos/v) + 3 videos (combi, felices, girasoles; sin audio)
+   25 fotos del cliente (assets/fotos/v) + 5 videos (combi, felices, girasoles, gasolinera, beso; sin audio)
    + 20 animaciones hechas para este pedido + 1 clip de stock (atardecer).
    Canciones del cliente, cada una desde su clímax: Pero Te Conocí (Reik), Hasta Mi Último Día,
    Amor Sincero (Grupo Bryndis), Mi Amor Por Ti.
@@ -207,11 +207,12 @@ window.TDN = (function () {
       creditos: cred(["Guion", "Escrito con todo mi amor"], ["Banda sonora", M.canciones[4]]),
       episodios: [
         {
-          titulo: "Copiloto de Mi Vida", duracion: 70,
+          titulo: "Copiloto de Mi Vida", duracion: 80,
           descripcion: "En cada camino, tú y yo.",
           escenas: [
             Fv("p11", "En cada camino,", "tú y yo."),
             Fv("p20", "Tú manejando,", "yo enamorándome más."),
+            V("gasolinera", "Hasta una parada en la gasolinera", "contigo se vuelve una aventura. 🇲🇽"),
             V("atardecer", "Ver juntos", "todos los atardeceres."),
             Fv("p13", "No importa el destino", "si vamos juntos."),
             Fv("p10", "Contigo a mi lado,", "todo está bien. 🚗")
@@ -219,11 +220,12 @@ window.TDN = (function () {
           recompensa: "Cupón: una cena, yo invito 🍽️"
         },
         {
-          titulo: "Nuestros Momentos", duracion: 70,
+          titulo: "Nuestros Momentos", duracion: 80,
           descripcion: "Los momentos sencillos que más valen.",
           escenas: [
             Fv("p03", "Los momentos sencillos", "son los que más valen."),
             Fv("p04", "Abrazados,", "el tiempo se detiene."),
+            V("beso", "Y esa sonrisa tuya…", "es mi momento favorito del día. 😘"),
             V("gracias", "Gracias", "por cuidar mi vida."),
             Fv("p14", "Contigo me siento", "en casa."),
             Fv("p12", "Te amo, mi amor,", "en todas tus versiones. ✍️")
