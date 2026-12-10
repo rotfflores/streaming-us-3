@@ -262,8 +262,8 @@ window.TDN = (function () {
     imagen: F.final,
     preguntas: [
       "¿Cuál es tu película o serie favorita de este regalo y por qué?",
-      "¿Qué fue lo primero que te gustó de mí?",
-      "¿Qué momento nuestro te gustaría volver a vivir?",
+      "¿Qué es lo que más te gusta hacer?",
+      "¿Cuál es tu pasatiempo favorito?",
       "¿A qué lugar te gustaría que fuéramos juntos?",
       "Escribe algo que nunca me hayas dicho."
     ],
@@ -274,9 +274,9 @@ Llegaste al final del catálogo, pero no de nuestra historia.
 
 Dices que tu título favorito es "${r[0]}". El mío es cualquiera en el que sales tú.
 
-Lo primero que te gustó de mí: ${r[1]}. Yo todavía no termino de contar todo lo que me gusta de ti.
+Lo que más te gusta hacer: ${r[1]}. Prometo acompañarte a hacerlo muchas veces.
 
-Lo que te gustaría volver a vivir: ${r[2]}. Lo viviría contigo mil veces.
+Tu pasatiempo favorito: ${r[2]}. Me encanta verte feliz haciendo lo que amas.
 
 Y el lugar al que quieres ir: ${r[3]}. Vamos juntos, de la mano.
 
