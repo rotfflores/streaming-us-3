@@ -11,6 +11,4 @@ if (window.PAGO_PENDIENTE) {
   })();
   throw new Error("Contenido bloqueado");
 }
-/* =====================================================================
-   TEMPORADAS DE NOSOTROS — Para Jieson
 window.TDN={pareja:{},fotos:{},media:{},acceso:{},notificacion:{},sitio:{},temporadas:[],extras:[],final:{},creditos:[],postCreditos:{}};
