@@ -156,24 +156,22 @@ window.TDN = (function () {
       }]
     },
     {
-      num: 2, tipo: "pelicula", titulo: "Eres", anio: 2026, clasificacion: "TP",
+      num: 2, tipo: "pelicula", titulo: "Nuestra Boda", anio: 2026, clasificacion: "TP",
       imagen: F.t3, ...son(2), top10: true,
-      sinopsis: "Francisco y Karla: el día que nos prometimos el uno al otro.",
+      sinopsis: "Las fotos de nuestra boda: Francisco y Karla, el día que nos prometimos el uno al otro.",
       creditos: cred(["Guion", "Nuestra boda"], ["Banda sonora", M.canciones[2]]),
       episodios: [{
         titulo: "Nuestra Boda", duracion: 102,
-        descripcion: "El día de nuestra promesa.",
+        descripcion: "Un capítulo con las fotos de nuestra boda.",
         escenas: [
-          V("boda", "Francisco y Karla:", "nuestra historia."),
-          Fv("p06", "Ese día te elegí", "para toda la vida."),
-          Fv("p03", "Eres lo que más quiero", "en este mundo."),
-          V("confeti", "Ese día prometimos", "caminar juntos siempre."),
+          Fv("p06", "Francisco y Karla:", "nuestra boda."),
+          Fv("p03", "Ese día te elegí", "para toda la vida."),
+          Fv("p22", "Un beso", "para sellar nuestra promesa. 💋"),
           Fv("p04", "Tú a mi lado,", "lo más bonito de mi vida."),
-          V("primerbeso", "Un beso", "para sellar la promesa. 💋"),
           Fv("p21", "Y a celebrar", "con todos los que nos quieren. 💃"),
+          Fv("p20", "El comienzo", "de una nueva aventura juntos."),
           Fv("p19", "Contigo, hasta en moto", "rumbo a nuestra nueva vida. 🏍️"),
-          V("eres", "Eres", "lo que más quiero."),
-          Fv("p26", "Hoy, mañana", "y siempre. 💍")
+          Fv("p23", "Nuestra promesa:", "juntos hasta viejitos. 💍")
         ],
         recompensa: "Cupón: una cena romántica, yo invito 🍷"
       }]
