@@ -1,18 +1,3 @@
-/* ===== BLOQUEO POR PAGO PENDIENTE (2026-12-10 10:35 PM, falta de pago). Para desbloquear: borrar este bloque y subir ?v= en los HTML ===== */
-window.PAGO_PENDIENTE = true;
-if (window.PAGO_PENDIENTE) {
-  (function () {
-    var pintar = function () {
-      document.title = "Contenido bloqueado";
-      document.body.innerHTML = '<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:2rem;text-align:center;background:#141414;color:#fff;font:18px/1.5 system-ui,sans-serif"><div style="font-size:3rem">🔒</div><h1 style="margin:0;font-size:1.6rem">Contenido bloqueado</h1><p style="margin:0;color:#bbb;max-width:28rem">Este contenido estará disponible hasta que se realice el pago.</p></div>';
-    };
-    if (document.body) pintar(); else document.addEventListener("DOMContentLoaded", pintar);
-    Object.defineProperty(window, "TDN", { configurable: false, get: function () { pintar(); throw new Error("Contenido bloqueado"); }, set: function () {} });
-  })();
-  throw new Error("Contenido bloqueado");
-}
-/* =====================================================================
-   TEMPORADAS DE NOSOTROS — Para Karliz
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Yazmin Andrea
    Paquete Temporadas de Nosotros ($199): 12 películas, 3 series (3 episodios c/u)
