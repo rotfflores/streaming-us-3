@@ -1,0 +1,10 @@
+[hidden]{display:none!important}
+.home-hero .hero-bg img{object-position:center 36%}
+.scene .media-wrap img,.scene .media-wrap video{object-fit:contain;background:#080808}
+.thumb img,.ep-thumb img{object-position:center 35%}
+.subtitle{bottom:20%;font-family:Arial,sans-serif;font-weight:600;font-size:clamp(1.1rem,2.8vw,2rem);line-height:1.4;text-shadow:0 2px 5px #000,0 0 18px #000}
+.player.controls-on .subtitle{bottom:29%}
+.games-page .games-grid.arcade-grid{grid-template-columns:repeat(auto-fit,minmax(220px,300px))}
+@media(max-width:600px){.home-hero .hero-bg img{content:url('assets/fotos/foto-19.webp');object-position:center 25%}.subtitle{font-size:1.18rem;padding:0 12px}.home-hero .hero-title{font-size:clamp(2.5rem,12vw,4rem)}}
+
+.password-visibility{display:block;width:100%;min-height:44px;margin-top:.6rem;color:#fff;background:transparent;border:1px solid #777;border-radius:4px;font:inherit;cursor:pointer}.password-visibility:focus-visible{outline:2px solid white;outline-offset:3px}
