@@ -107,30 +107,26 @@ window.TDN = (function () {
   const temporadas = [
     /* =================== PELÍCULAS =================== */
     {
-      num: 0, tipo: "pelicula", titulo: "Te Confieso", anio: 2026, clasificacion: "TP",
-      imagen: F.t0, ...son(0), top10: true,
-      sinopsis: "Las palabras de Nato para Iliana, tal como las escribió: un amor que no es perfecto, pero es sincero. Basada en una historia real.",
-      creditos: cred(["Guion", "Nato, con todo su corazón"], ["Banda sonora", M.canciones[0]]),
+      num: 0, tipo: "pelicula", titulo: "Universo Paralelo", anio: 2026, clasificacion: "TP",
+      imagen: F.t2, ...son(2), top10: true,
+      sinopsis: "Todo lo que amo de ti, Iliana, y todo lo que te agradezco. En este y en cualquier universo.",
+      creditos: cred(["Guion", "Todo lo que amo de ti"], ["Banda sonora", M.canciones[2]]),
       episodios: [{
-        titulo: "Te Confieso", duracion: 112,
-        descripcion: "Lo que Nato quiere decirte.",
+        titulo: "Universo Paralelo", duracion: 104,
+        descripcion: "Lo que amo de ti.",
         escenas: [
-          V("titulo", "Me ha costado un poco saber", "romantizar nuestros momentos", "pero estoy aprendiendo..."),
-          Fv("p01", "Y de este modo inmortalizar los felices y de amor", "que son muchos MAS! que los malos,"),
-          V("felices", "y son los que estoy seguro", "mantienen fuerte nuestro sentimiento,"),
-          Fv("p09", "si bien hemos pasado un tiempo de tropiezos y enseñanzas", "más por mi persona (la parte inmadura)"),
-          V("florecera", "y gracias a que me los haz hecho reconocer,", "tengo la firme creencia", "de que lo nuestro florecerá."),
-          Fv("p11", "Ya que aún nos queda mucho tiempo", "y cosas por vivir."),
-          V("perdonar", "Son tiempos de amor y de compartir,", "pero sobre todo de perdonar…"),
-          Fv("p18", "lamento el hecho de no poder tenerte a mi lado en estos momentos", "y lo respetaré si así es tu deseo"),
-          V("navidad", "(el mío de Navidad", "es estar juntos de nuevo)."),
-          V("cambia", "Pero todo cambia", "y no doy por perdido todo."),
-          Fv("p16", "No me cansaré de decir", "que eres el amor de mi vida"),
-          V("sincero", "Mi amor por ti sé que no es perfecto,", "pero es sincero."),
-          V("teamo", "Te amo Iliana"),
-          V("nato", "Con amor Nato")
+          V("universo", "En cualquier universo", "te elegiría a ti."),
+          Fv("p18", "Tu mirada,", "que me calma."),
+          V("sonrisa", "Tu sonrisa", "es mi lugar favorito."),
+          Fv("p16", "Tu forma de ser,", "única en el mundo."),
+          Fv("p09", "Para mí,", "tú siempre te llevas el premio. 🏆"),
+          Fv("p12", "Hasta disfrazados", "somos el mejor equipo."),
+          Fv("p13", "Contigo, cualquier lugar", "se vuelve una fiesta."),
+          V("gracias", "Gracias por enseñarme", "y por tenerme paciencia."),
+          Fv("p15", "Gracias por cada momento", "que hemos vivido juntos."),
+          V("cielo", "Te quiero más", "que a las estrellas. ✨")
         ],
-        recompensa: "Cupón: una cita donde tú eliges todo 🌹"
+        recompensa: "Cupón: una noche de película, tú eliges 🍿"
       }]
     },
     {
@@ -157,30 +153,7 @@ window.TDN = (function () {
       }]
     },
     {
-      num: 2, tipo: "pelicula", titulo: "Universo Paralelo", anio: 2026, clasificacion: "TP",
-      imagen: F.t2, ...son(2), top10: true,
-      sinopsis: "Todo lo que amo de ti, Iliana, y todo lo que te agradezco. En este y en cualquier universo.",
-      creditos: cred(["Guion", "Todo lo que amo de ti"], ["Banda sonora", M.canciones[2]]),
-      episodios: [{
-        titulo: "Universo Paralelo", duracion: 104,
-        descripcion: "Lo que amo de ti.",
-        escenas: [
-          V("universo", "En cualquier universo", "te elegiría a ti."),
-          Fv("p18", "Tu mirada,", "que me calma."),
-          V("sonrisa", "Tu sonrisa", "es mi lugar favorito."),
-          Fv("p16", "Tu forma de ser,", "única en el mundo."),
-          Fv("p09", "Para mí,", "tú siempre te llevas el premio. 🏆"),
-          Fv("p12", "Hasta disfrazados", "somos el mejor equipo."),
-          Fv("p13", "Contigo, cualquier lugar", "se vuelve una fiesta."),
-          V("gracias", "Gracias por enseñarme", "y por tenerme paciencia."),
-          Fv("p15", "Gracias por cada momento", "que hemos vivido juntos."),
-          V("cielo", "Te quiero más", "que a las estrellas. ✨")
-        ],
-        recompensa: "Cupón: una noche de película, tú eliges 🍿"
-      }]
-    },
-    {
-      num: 3, tipo: "pelicula", titulo: "Playas Marinas", anio: 2026, clasificacion: "TP",
+      num: 2, tipo: "pelicula", titulo: "Playas Marinas", anio: 2026, clasificacion: "TP",
       imagen: F.t3, ...son(3), top10: true,
       sinopsis: "Lo que todavía nos queda por vivir: más playas, más atardeceres y más momentos juntos.",
       creditos: cred(["Guion", "Lo que aún nos queda por vivir"], ["Banda sonora", M.canciones[3]]),
@@ -200,6 +173,33 @@ window.TDN = (function () {
           V("cuidar", "Quiero cuidarte", "toda la vida.")
         ],
         recompensa: "Cupón: un día de playa juntos 🏖️"
+      }]
+    },
+    {
+      num: 3, tipo: "pelicula", titulo: "Te Confieso", anio: 2026, clasificacion: "TP",
+      imagen: F.t0, ...son(0), top10: true,
+      sinopsis: "Las palabras de Nato para Iliana, tal como las escribió: un amor que no es perfecto, pero es sincero. Basada en una historia real.",
+      creditos: cred(["Guion", "Nato, con todo su corazón"], ["Banda sonora", M.canciones[0]]),
+      episodios: [{
+        titulo: "Te Confieso", duracion: 112,
+        descripcion: "Lo que Nato quiere decirte.",
+        escenas: [
+          V("titulo", "Me ha costado un poco saber", "romantizar nuestros momentos", "pero estoy aprendiendo..."),
+          Fv("p01", "Y de este modo inmortalizar los felices y de amor", "que son muchos MAS! que los malos,"),
+          V("felices", "y son los que estoy seguro", "mantienen fuerte nuestro sentimiento,"),
+          Fv("p09", "si bien hemos pasado un tiempo de tropiezos y enseñanzas", "más por mi persona (la parte inmadura)"),
+          V("florecera", "y gracias a que me los haz hecho reconocer,", "tengo la firme creencia", "de que lo nuestro florecerá."),
+          Fv("p11", "Ya que aún nos queda mucho tiempo", "y cosas por vivir."),
+          V("perdonar", "Son tiempos de amor y de compartir,", "pero sobre todo de perdonar…"),
+          Fv("p18", "lamento el hecho de no poder tenerte a mi lado en estos momentos", "y lo respetaré si así es tu deseo"),
+          V("navidad", "(el mío de Navidad", "es estar juntos de nuevo)."),
+          V("cambia", "Pero todo cambia", "y no doy por perdido todo."),
+          Fv("p16", "No me cansaré de decir", "que eres el amor de mi vida"),
+          V("sincero", "Mi amor por ti sé que no es perfecto,", "pero es sincero."),
+          V("teamo", "Te amo Iliana"),
+          V("nato", "Con amor Nato")
+        ],
+        recompensa: "Cupón: una cita donde tú eliges todo 🌹"
       }]
     },
 
