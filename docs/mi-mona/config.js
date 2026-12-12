@@ -1,5 +1,5 @@
 /* ===== BLOQUEO POR PAGO PENDIENTE (2026-12-10 12:05 PM, hasta que realice el pago). Para desbloquear: PAGO_PENDIENTE = false y subir ?v= en los HTML ===== */
-window.PAGO_PENDIENTE = true;
+window.PAGO_PENDIENTE = false;
 if (window.PAGO_PENDIENTE) {
   (function () {
     var pintar = function () {
