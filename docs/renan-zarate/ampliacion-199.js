@@ -1,7 +1,9 @@
 // Ampliación aditiva. Los datos y archivos de la experiencia anterior permanecen intactos.
 (() => {
   const c = window.TDN;
-  const foto = (cap, n) => `assets/historia-60/cap${cap}-${String(n).padStart(2,'0')}.webp`;
+  const foto = (cap, n) => cap===8 && n>1
+    ? `assets/historia-60/homenaje-${({2:'hugo',3:'ed',4:'delfina',5:'ernesto'})[n]}.webp`
+    : `assets/historia-60/cap${cap}-${String(n).padStart(2,'0')}.webp`;
   const tracks = [
     {musica:'assets/historia-60/contigo.mp3',cancion:'Contigo'},
     {musica:'assets/historia-60/toda-una-vida.mp3',cancion:'Toda una vida'},
@@ -87,15 +89,18 @@
       [7,'Aunque cada quien tiene su techo,','el corazón sigue regresando al mismo origen.']
     ],2),
     film(12,8,'Los que nos cuidan desde el cielo',
-      'En memoria de Don Sé, Doña Reyna y nuestro hermano Hugo. Su ejemplo, su voz y el cariño que dejaron siguen entre nosotros.',[
+      'En memoria de Don Sé, Doña Reyna, nuestro hermano Hugo y nuestros cuñados Delfina, Ernesto y Ed. El cariño que dejaron sigue entre nosotros.',[
       [1,'Hoy celebramos sesenta años de historia.','También nos detenemos a recordar a quienes nos hacen falta.'],
-      [5,'Don Sé y Doña Reyna ya descansan.','Su ejemplo sigue acompañando la vida de nuestra familia.'],
+      [1,'Don Sé y Doña Reyna ya descansan.','Su ejemplo sigue acompañando la vida de nuestra familia.'],
       [2,'Recordamos con cariño a nuestro hermano Hugo,','que se nos adelantó en el camino.'],
-      [3,'Su lugar permanece en las anécdotas','y en el afecto que compartimos al recordarlo.'],
-      [4,'Papá, Mamá, Hugo: los llevamos con nosotros.','Su recuerdo tiene un lugar en cada reunión.'],
+      [4,'Recordamos también a nuestra cuñada Delfina.','Su lugar permanece en la memoria y el cariño de la familia.'],
+      [5,'A nuestro cuñado Ernesto, lo recordamos con cariño.','Su recuerdo sigue formando parte de nuestra historia.'],
+      [3,'Y a nuestro cuñado Ed, que también se nos adelantó.','Lo llevamos con nosotros en el afecto y los recuerdos compartidos.'],
+      [1,'Don Sé, Doña Reyna, Hugo, Delfina, Ernesto y Ed:','su recuerdo tiene un lugar en cada reunión familiar.'],
       [1,'Gracias por tanta vida sembrada.','Siguen presentes en lo que aprendimos de ustedes.']
     ],1)
   ];
+  films[7].creditos=[['En memoria de','Don Sé, Doña Reyna, Hugo, Delfina, Ernesto y Ed'],...credits.slice(1)];
   const legacy = {
     num:13,tipo:'serie',titulo:'9. Sesenta años después: nietos y bisnietos',anio:'1966–2026',clasificacion:'TP',
     imagen:foto(9,4),...tracks[2],sinopsis:'El último capítulo del relato: de aquellos once viajeros y los tres que se sumaron, a las generaciones que hoy celebran su legado.',creditos:credits,capituloHistoria:9,
@@ -182,7 +187,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     document.title='Don Sé y Doña Reyna · 60 años de historia';
     main.innerHTML=head('1966–2026 · HOMENAJE FAMILIAR','Don Sé y Doña Reyna','Sesenta años desde aquel viaje con once hijos. Una historia de raíces, esfuerzo y cariño que hoy comparten hijos, nietos y bisnietos.')+
       `<a class="btn btn-play" href="episodio.html?t=5&e=1">Comenzar el capítulo 1</a><div class="h60-chapters">${[...h.films,h.legacy].map(s=>`<a class="h60-chapter" href="temporada.html?t=${s.num}"><img src="${s.imagen}" alt="Recuerdo familiar del capítulo ${s.capituloHistoria}" loading="lazy"><div><span>CAPÍTULO ${s.capituloHistoria}${s.tipo==='serie'?' · DOS EPISODIOS':''}</span><h2>${esc(s.titulo.replace(/^\d+\. /,''))}</h2><p>${esc(s.sinopsis)}</p><b>Ver capítulo →</b></div></a>`).join('')}</div>
-      <section class="h60-note"><h2>La memoria también se comparte</h2><p>En recuerdo de Don Sé, Doña Reyna y Hugo. Con gratitud a Pepe, Hugo, Javier, Irasema, Oralia, Miriam y Cande, los siete mayores que ayudaron a abrir camino.</p><p>Once llegaron de Tlacotepec. Martha, Víctor y Miguel se sumaron en Puebla. Catorce hermanos, muchos caminos y un mismo origen.</p><a class="btn btn-gray" href="temporada.html?t=14">Ver la serie «Raíces que nos reúnen»</a></section>
+      <section class="h60-note"><h2>La memoria también se comparte</h2><p>En recuerdo de Don Sé, Doña Reyna, Hugo, Delfina, Ernesto y Ed. Con gratitud a Pepe, Hugo, Javier, Irasema, Oralia, Miriam y Cande, los siete mayores que ayudaron a abrir camino.</p><p>Once llegaron de Tlacotepec. Martha, Víctor y Miguel se sumaron en Puebla. Catorce hermanos, muchos caminos y un mismo origen.</p><a class="btn btn-gray" href="temporada.html?t=14">Ver la serie «Raíces que nos reúnen»</a></section>
       <div class="h60-links"><a href="recuerdos.html">Abrir el álbum familiar →</a><a href="canciones.html">Escuchar las canciones →</a><a href="index.html">Volver a Renan y Blanca Laura →</a></div>`;
   }else if(page==='canciones'){
     document.title='Canciones de nuestra historia';
