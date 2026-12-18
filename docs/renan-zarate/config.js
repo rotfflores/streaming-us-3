@@ -140,16 +140,14 @@ window.TDN = {
           "duracion": 96,
           "escenas": [
             {
-              "img": "assets/ambiente/cielo.webp",
-              "poster": "",
+              "img": "assets/fotos/cliente-diciembre-02.webp",
               "texto": [
                 "Yo estudiaba ingeniería en la Universidad Autónoma de Puebla.",
                 "Tú, arquitectura, en la escuela de al lado."
               ]
             },
             {
-              "img": "assets/ambiente/horizonte.webp",
-              "poster": "",
+              "img": "assets/fotos/cliente-diciembre-02.webp",
               "texto": [
                 "Compartíamos universidad y caminos cercanos.",
                 "Y, sin embargo, todavía no nos conocíamos."
@@ -170,8 +168,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer.jpg",
+              "img": "assets/fotos/cliente-diciembre-01.webp",
               "texto": [
                 "Siempre he sido tonto para empezar una relación.",
                 "Así que intenté algo que sí podía ofrecerte: ser tu mejor amigo."
@@ -185,7 +182,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/fotos/foto-02.webp",
+              "img": "assets/fotos/cliente-diciembre-01.webp",
               "texto": [
                 "Hoy miro lo que nació de aquel encuentro.",
                 "Y agradezco cada casualidad que me acercó a ti."
@@ -337,14 +334,15 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/fotos/foto-04.webp",
+              "img": "assets/video/ray-diana-etapas.mp4",
               "texto": [
                 "Después llegaron Ray y Diana.",
                 "Qué afortunados somos de que hayan sido ellos nuestros hijos."
-              ]
+              ],
+              "poster": "assets/fotos/ray-diana-etapas.jpg"
             },
             {
-              "img": "assets/fotos/foto-10.webp",
+              "img": "assets/fotos/cliente-diciembre-03.webp",
               "texto": [
                 "Ray y Diana son lo más valioso que tengo.",
                 "Gracias por construir conmigo esta familia."
@@ -358,7 +356,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/fotos/foto-15.webp",
+              "img": "assets/fotos/cliente-diciembre-04.webp",
               "texto": [
                 "Nuestros hijos ahora viven en Varsovia.",
                 "La distancia cambia las visitas; nunca el lugar que tienen en nosotros."
@@ -684,9 +682,26 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/fotos/foto-07.webp",
+              "img": "assets/fotos/cliente-diciembre-05.webp",
               "texto": [
-                "Ray y Diana tienen sus propios caminos.",
+                "Ray y Diana tienen sus propios caminos."
+              ]
+            },
+            {
+              "img": "assets/fotos/cliente-diciembre-08.webp",
+              "texto": [
+                "Ray y Diana tienen sus propios caminos."
+              ]
+            },
+            {
+              "img": "assets/fotos/cliente-diciembre-06.webp",
+              "texto": [
+                "Natalia y Marcin ya son también parte de nuestra familia."
+              ]
+            },
+            {
+              "img": "assets/fotos/cliente-diciembre-09.webp",
+              "texto": [
                 "Natalia y Marcin ya son también parte de nuestra familia."
               ]
             },
@@ -699,7 +714,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/fotos/foto-18.webp",
+              "img": "assets/fotos/cliente-diciembre-07.webp",
               "texto": [
                 "Quiero que sigamos cuidando nuestra amistad.",
                 "Escucharnos, reírnos y elegirnos en los días comunes."
